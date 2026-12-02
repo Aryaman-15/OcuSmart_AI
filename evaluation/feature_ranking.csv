@@ -1,0 +1,31 @@
+,F_score,p_value,mutual_info,description
+sector_1,6255.472279609589,0.0,0.5126295976302584,"Mean intensity of angular sector 1 (45 deg each, 0 = right, clockwise) / pupil mean"
+reflex_dy,6427.988481054448,0.0,0.5110925976611367,Brightness-weighted reflex centroid offset y / r
+reflex_dx,3605.837709586596,0.0,0.4714183552022486,Brightness-weighted reflex centroid offset x / r
+slope_y,5923.117130705079,0.0,0.4682214895626493,"Vertical brightness gradient across pupil (per radius, relative, +down)"
+sector_0,4708.236522365573,0.0,0.4494463192233089,"Mean intensity of angular sector 0 (45 deg each, 0 = right, clockwise) / pupil mean"
+slope_x,3346.4839947602386,0.0,0.4294912844716938,"Horizontal brightness gradient across pupil (per radius, relative)"
+crescent_dx,2638.308977092198,0.0,0.4174708307776176,Crescent centroid offset x / r (NaN if no crescent)
+crescent_dy,4259.468085512103,0.0,0.40761354066025146,Crescent centroid offset y / r (NaN if no crescent)
+sector_4,3879.1152591311547,0.0,0.392103159483276,"Mean intensity of angular sector 4 (45 deg each, 0 = right, clockwise) / pupil mean"
+sector_6,4020.675056861989,0.0,0.39049402537180145,"Mean intensity of angular sector 6 (45 deg each, 0 = right, clockwise) / pupil mean"
+sector_5,5255.546405391918,0.0,0.3850100878632907,"Mean intensity of angular sector 5 (45 deg each, 0 = right, clockwise) / pupil mean"
+sector_2,3598.8654357179594,0.0,0.3697878190663564,"Mean intensity of angular sector 2 (45 deg each, 0 = right, clockwise) / pupil mean"
+reflex_mean,5171.8490589700195,0.0,0.3561209622514989,Mean reflex intensity inside pupil (0-1)
+reflex_p90,5052.750307971023,0.0,0.3506291184816208,90th percentile pupil intensity (0-1)
+reflex_iris_contrast,3991.7522516944496,0.0,0.316321128244619,(pupil - iris) / iris brightness
+reflex_p10,3060.61242142133,0.0,0.30638390838894436,10th percentile pupil intensity (0-1)
+sector_3,1313.2283500189899,0.0,0.25961464185526917,"Mean intensity of angular sector 3 (45 deg each, 0 = right, clockwise) / pupil mean"
+sector_7,930.0106558859768,0.0,0.22940499560259875,"Mean intensity of angular sector 7 (45 deg each, 0 = right, clockwise) / pupil mean"
+ring_middle,1898.254174991552,0.0,0.2123572364706141,Mean intensity 0.3-0.6r / pupil mean
+reflex_disp,605.6713312926803,1.8113864550866867e-250,0.15420909295189444,Normalised reflex displacement |offset| / r
+reflex_std,1735.0486532015357,0.0,0.15224355302785342,Brightness variation inside pupil (0-1)
+crescent_contrast,1508.5543201340092,0.0,0.13975203806509784,Crescent vs rest-of-pupil brightness (0-1)
+ring_outer,1014.6936479139506,0.0,0.1333865783485928,Mean intensity 0.6-0.9r / pupil mean
+hirschberg_ratio,165.06442004054324,2.246196616075297e-71,0.12184658976994744,"Corneal reflex displacement / pupil radius, H = d/r"
+crescent_area_frac,218.6155697773991,7.344776169095769e-94,0.1200983046276376,Crescent area / pupil area (0 when no crescent)
+slope_mag,259.93290269372017,4.5557483296337896e-111,0.1186949135072568,Magnitude of brightness gradient
+crescent_width,293.39597612793625,6.472078062889653e-125,0.09826548296974047,Crescent width as fraction of pupil diameter
+ring_inner,180.22432952251233,9.22203067833415e-78,0.09123529146044307,Mean intensity 0-0.3r / pupil mean
+glint_present,721.2958653803059,2.340822690458602e-295,0.08209423453822473,1 if a corneal reflex (glint) was found
+crescent_present,4.05290431341087,0.017397377727605287,0.0,"1 if an asymmetric bright crescent was found, else 0"
