@@ -1,0 +1,6 @@
+cache/
+training_backups/
+captures/
+__pycache__/
+*.pyc
+dataset/
